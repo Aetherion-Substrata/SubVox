@@ -14,6 +14,8 @@ Built by Jacob at Aetherion Substrata in .lx, his own systems language.
 
 Unzip it anywhere and double-click **SubVox.exe**. Free to use.
 
+Windows may show a blue box the first time. Click **More info**, then **Run anyway**.
+
 ## Speed
 
 Measured on an RTX 5070 Ti, warm, 11 test phrases:
